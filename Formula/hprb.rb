@@ -1,9 +1,9 @@
 class Hprb < Formula
   desc "Command-line client for the homepage-rb API"
   homepage "https://github.com/jutonz/homepage-rb/tree/main/cli"
-  url "https://github.com/jutonz/homepage-rb/releases/download/cli-v0.6.0/hprb-0.6.0-darwin-arm64.tar.gz"
-  version "0.6.0"
-  sha256 "1813b13a3c492e156e4be31fa990b6c0d161e44fa761dd38f8f751180417c066"
+  url "https://github.com/jutonz/homepage-rb/releases/download/cli-v0.6.1/hprb-0.6.1-darwin-arm64.tar.gz"
+  version "0.6.1"
+  sha256 "73fc4b6764b51f76cb9cd092a2865f3437be42d8ecb025790a90acee7efcd8ff"
 
   depends_on arch: :arm64
   depends_on :macos
